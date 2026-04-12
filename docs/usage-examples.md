@@ -9,3 +9,4 @@ Quick-start examples and recommended configuration defaults.
 - (2026-08-01) Reviewed usage examples notes and setup steps.
 - (2026-11-04) Reviewed usage examples notes and setup steps.
 - (2026-12-27) Reviewed usage examples notes and setup steps.
+- (2026-04-12) Reviewed usage examples notes and setup steps.
