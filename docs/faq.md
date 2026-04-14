@@ -11,3 +11,4 @@ Answers to common questions about configuration and runtime behavior.
 - (2026-08-11) Reviewed faq notes and setup steps.
 - (2026-11-26) Reviewed faq notes and setup steps.
 - (2026-04-07) Reviewed faq notes and setup steps.
+- (2026-04-14) Reviewed faq notes and setup steps.
