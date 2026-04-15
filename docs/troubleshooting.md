@@ -12,3 +12,4 @@ Common setup issues, environment checks, and recovery steps.
 - (2026-10-25) Reviewed troubleshooting notes and setup steps.
 - (2026-11-27) Reviewed troubleshooting notes and setup steps.
 - (2026-12-01) Reviewed troubleshooting notes and setup steps.
+- (2026-04-15) Reviewed troubleshooting notes and setup steps.
