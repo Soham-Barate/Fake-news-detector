@@ -125,3 +125,7 @@ make test
 *Senior AI Engineer & Data Scientist*
 
 [LinkedIn](https://linkedin.com/in/soham-barate-7429181a9) | [GitHub](https://github.com/goddex-123)
+
+## Notes
+
+- (2026-04-15) Verify environment variables before running locally.
