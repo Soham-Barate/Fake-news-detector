@@ -131,3 +131,4 @@ make test
 - (2026-04-15) Verify environment variables before running locally.
 - (2026-04-24) Check the `docs/` directory for troubleshooting and usage notes.
 - (2026-05-18) Keep local caches and temporary outputs excluded via `.gitignore`.
+- (2026-05-28) Run dependencies inside an isolated virtual environment when possible.
