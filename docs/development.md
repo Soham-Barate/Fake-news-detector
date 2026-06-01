@@ -7,3 +7,4 @@ Local setup workflow, dependency installation, and verification notes.
 - Confirm local dependencies match project requirements.
 - Verify `.env` or local secrets are never committed.
 - (2026-05-06) Reviewed development setup notes and setup steps.
+- (2026-06-01) Reviewed development setup notes and setup steps.
