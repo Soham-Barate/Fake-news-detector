@@ -6,3 +6,4 @@ Incremental notes tracking documentation and repository hygiene updates.
 
 - Confirm local dependencies match project requirements.
 - Verify `.env` or local secrets are never committed.
+- (2026-06-12) Reviewed maintenance notes notes and setup steps.
