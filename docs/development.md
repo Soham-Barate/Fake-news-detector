@@ -16,3 +16,4 @@ Local setup workflow, dependency installation, and verification notes.
 - (2026-06-22) Reviewed development setup notes and setup steps.
 - (2026-07-03) Reviewed development setup notes and setup steps.
 - (2026-07-08) Reviewed development setup notes and setup steps.
+- (2026-08-03) Reviewed development setup notes and setup steps.
