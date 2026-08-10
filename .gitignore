@@ -72,3 +72,4 @@ temp/
 *.tmp
 .ruff_cache/
 .ipynb_checkpoints/
+.mypy_cache/
