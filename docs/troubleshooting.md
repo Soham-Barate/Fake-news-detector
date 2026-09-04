@@ -6,3 +6,4 @@ Common setup issues, environment checks, and recovery steps.
 
 - Confirm local dependencies match project requirements.
 - Verify `.env` or local secrets are never committed.
+- (2026-09-04) Reviewed troubleshooting notes and setup steps.
