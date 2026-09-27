@@ -8,3 +8,4 @@ Common setup issues, environment checks, and recovery steps.
 - Verify `.env` or local secrets are never committed.
 - (2026-09-04) Reviewed troubleshooting notes and setup steps.
 - (2026-09-18) Reviewed troubleshooting notes and setup steps.
+- (2026-09-27) Reviewed troubleshooting notes and setup steps.
