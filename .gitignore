@@ -75,3 +75,4 @@ temp/
 .mypy_cache/
 .env
 .venv/
+.pytest_cache/
